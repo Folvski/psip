@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental</title>
+    
+    <!-- Подключаем шрифт Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="container header-content">
+            <!-- Логотип -->
+            <a href="#" class="logo">
+                  <img src="img/footer-logo.png" alt="Car Rental Logo">
+                Car Rental
+            </a>
+
+            <!-- Навигация -->
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#" class="active">Vehicles</a></li>
+                    <li><a href="#">Details</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <!-- Контакты -->
+            <div class="header-contact">
+                <div class="phone-circle">
+    <img src="img/icon-phone.png" alt="Phone" style="width: 20px; height: 20px;">
+</div>
+                <div class="phone-text">
+                    <span>Need help?</span>
+                    <strong>+996 247-1680</strong>
+                </div>
+            </div>
+            
+            <!-- Бургер меню для мобильных -->
+            <button class="burger-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Секция -->
+    <section class="hero">
+        <div class="container hero-wrapper">
+            
+            <!-- Левая часть: Текст -->
+            <div class="hero-text">
+                <h1>Experience the road<br>like never before</h1>
+                <p>Aliquam adipiscing velit semper morbi. Purus non eu cursus porttitor tristique et gravida. Quis nunc interdum gravida ullamcorper.</p>
+                <a href="#" class="btn btn-orange">View all cars</a>
+            </div>
+
+            <!-- Правая часть: Форма бронирования -->
+            <div class="booking-card">
+                <h2>Book your car</h2>
+                <form action="#">
+                    <div class="form-group">
+                        <select>
+                            <option value="" disabled selected>Car type</option>
+                            <option>Sedan</option>
+                            <option>SUV</option>
+                            <option>Coupe</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select>
+                            <option value="" disabled selected>Place of rental</option>
+                            <option>Airport</option>
+                            <option>City Center</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select>
+                            <option value="" disabled selected>Place of return</option>
+                            <option>Airport</option>
+                            <option>City Center</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group date-group">
+                        <label>Rental date</label>
+                        <input type="date">
+                    </div>
+                    
+                    <div class="form-group date-group">
+                        <label>Return date</label>
+                        <input type="date">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-full-orange">Book now</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Блок Преимуществ  -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <!-- Карточка 1 -->
+                <div class="feature-item">
+                    <div class="icon-box">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <h3>Availability</h3>
+                    <p>Diam tincidunt tincidunt erat at semper fermentum. Id ultricies quis</p>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="feature-item">
+                    <div class="icon-box">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"></path><circle cx="6.5" cy="16.5" r="2.5"></circle><circle cx="16.5" cy="16.5" r="2.5"></circle></svg>
+                    </div>
+                    <h3>Comfort</h3>
+                    <p>Gravida auctor fermentum morbi vulputate ac egestas orcietum convallis</p>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="feature-item">
+                    <div class="icon-box">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4"></path><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"></path><path d="M18 12a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v-8h-4z"></path></svg>
+                    </div>
+                    <h3>Savings</h3>
+                    <p>Pretium convallis id diam sed commodo vestibulum lobortis volutpat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Информационный блок (Info Section) -->
+    <section class="info-section">
+        <div class="container info-wrapper">
+            <!-- Левая часть: Картинка -->
+            <div class="info-image">
+                <img src="img/info-img.jpg" alt="Car Interior">
+            </div>
+
+            <!-- Правая часть: Список -->
+            <div class="info-content">
+                <div class="info-item">
+                    <div class="number-circle">1</div>
+                    <div class="text-box">
+                        <h4>Erat at semper</h4>
+                        <p>Non amet fermentum est in enim at sit ullamcorper. Sit elementum rhoncus nullam feugiat. Risus sem fermentum</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="number-circle">2</div>
+                    <div class="text-box">
+                        <h4>Urna nec vivamus risus duis arcu</h4>
+                        <p>Aliquam adipiscing velit semper morbi. Purus non eu cursus porttitor tristique et gravida. Quis nunc interdum gravida ullamcorper</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="number-circle">3</div>
+                    <div class="text-box">
+                        <h4>Lobortis euismod imperdiet tempus</h4>
+                        <p>Viverra scelerisque mauris et nullam molestie et. Augue adipiscing praesent nisl cras nunc luctus viverra nisi</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="number-circle">4</div>
+                    <div class="text-box">
+                        <h4>Cras nulla aliquet nam eleifend amet et</h4>
+                        <p>Aliquam adipiscing velit semper morbi. Purus non eu cursus porttitor tristique et gravida. Quis nunc interdum gravida ullamcorper sed integer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Каталога Автомобилей  -->
+    <section class="catalog">
+        <div class="container">
+            <!-- Заголовок секции -->
+            <div class="section-header">
+                <h2>Choose the car that<br>suits you</h2>
+                <a href="#" class="view-all-link">View All <span>&rarr;</span></a>
+            </div>
+
+            <!-- Сетка карточек -->
+            <div class="cars-grid">
+                
+                <!-- Карточка 1 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder">
+                        <img src="img/placeholder-car.png" alt="Car Photo">
+                        
+                    </div>
+                    <div class="car-details">
+                        <div class="car-title-price">
+                            <div>
+                                <h3>Mercedes</h3>
+                                <span class="car-type">Sedan</span>
+                            </div>
+                            <div class="price">
+                                <strong>$25</strong>
+                                <span>/ per day</span>
+                            </div>
+                        </div>
+                        
+                        <div class="car-specs">
+                            <div class="spec-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M8 2v4m8-4v4M4 10h16M4 14h16M4 18h16M4 22h16"></path></svg>
+                                <span>Automat</span>
+                            </div>
+                            <div class="spec-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M3 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M13 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M3 10h18"></path><path d="M12 2L8 6h8l-4-4z"></path></svg>
+                                <span>PB 95</span>
+                            </div>
+                            <div class="spec-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"></path></svg>
+                                <span>Air Conditioner</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-purple">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder">
+                        <img src="img/placeholder-car.png" alt="Car Photo">
+                        
+                    </div>
+                    <div class="car-details">
+                        <div class="car-title-price">
+                            <div>
+                                <h3>Mercedes</h3>
+                                <span class="car-type">Sport</span>
+                            </div>
+                            <div class="price">
+                                <strong>$50</strong>
+                                <span>/ per day</span>
+                            </div>
+                        </div>
+                        <div class="car-specs">
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M8 2v4m8-4v4M4 10h16M4 14h16M4 18h16M4 22h16"></path></svg><span>Automat</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M3 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M13 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M3 10h18"></path><path d="M12 2L8 6h8l-4-4z"></path></svg><span>PB 95</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"></path></svg><span>Air Conditioner</span></div>
+                        </div>
+                        <button class="btn btn-purple">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder">
+                        <img src="img/placeholder-car.png" alt="Car Photo">
+                        
+                    </div>
+                    <div class="car-details">
+                        <div class="car-title-price">
+                            <div>
+                                <h3>Mercedes</h3>
+                                <span class="car-type">Sedan</span>
+                            </div>
+                            <div class="price">
+                                <strong>$45</strong>
+                                <span>/ per day</span>
+                            </div>
+                        </div>
+                        <div class="car-specs">
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M8 2v4m8-4v4M4 10h16M4 14h16M4 18h16M4 22h16"></path></svg><span>Automat</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M3 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M13 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M3 10h18"></path><path d="M12 2L8 6h8l-4-4z"></path></svg><span>PB 95</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"></path></svg><span>Air Conditioner</span></div>
+                        </div>
+                        <button class="btn btn-purple">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder">
+                        <img src="img/placeholder-car.png" alt="Car Photo">
+                        
+                    </div>
+                    <div class="car-details">
+                        <div class="car-title-price">
+                            <div>
+                                <h3>Porsche</h3>
+                                <span class="car-type">SUV</span>
+                            </div>
+                            <div class="price">
+                                <strong>$40</strong>
+                                <span>/ per day</span>
+                            </div>
+                        </div>
+                        <div class="car-specs">
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M8 2v4m8-4v4M4 10h16M4 14h16M4 18h16M4 22h16"></path></svg><span>Automat</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M3 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M13 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M3 10h18"></path><path d="M12 2L8 6h8l-4-4z"></path></svg><span>PB 95</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"></path></svg><span>Air Conditioner</span></div>
+                        </div>
+                        <button class="btn btn-purple">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder">
+                        <img src="img/placeholder-car.png" alt="Car Photo">
+                        
+                    </div>
+                    <div class="car-details">
+                        <div class="car-title-price">
+                            <div>
+                                <h3>Toyota</h3>
+                                <span class="car-type">Sedan</span>
+                            </div>
+                            <div class="price">
+                                <strong>$35</strong>
+                                <span>/ per day</span>
+                            </div>
+                        </div>
+                        <div class="car-specs">
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M8 2v4m8-4v4M4 10h16M4 14h16M4 18h16M4 22h16"></path></svg><span>Automat</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M3 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M13 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M3 10h18"></path><path d="M12 2L8 6h8l-4-4z"></path></svg><span>PB 95</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"></path></svg><span>Air Conditioner</span></div>
+                        </div>
+                        <button class="btn btn-purple">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder">
+                        <img src="img/placeholder-car.png" alt="Car Photo">
+                        
+                    </div>
+                    <div class="car-details">
+                        <div class="car-title-price">
+                            <div>
+                                <h3>Porsche</h3>
+                                <span class="car-type">SUV</span>
+                            </div>
+                            <div class="price">
+                                <strong>$50</strong>
+                                <span>/ per day</span>
+                            </div>
+                        </div>
+                        <div class="car-specs">
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M8 2v4m8-4v4M4 10h16M4 14h16M4 18h16M4 22h16"></path></svg><span>Automat</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M3 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M13 22v-8c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v8"></path><path d="M3 10h18"></path><path d="M12 2L8 6h8l-4-4z"></path></svg><span>PB 95</span></div>
+                            <div class="spec-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5e3ce6" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"></path></svg><span>Air Conditioner</span></div>
+                        </div>
+                        <button class="btn btn-purple">View Details</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Статистики -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-header">
+                <h2>Facts In Numbers</h2>
+                <p>Amet cras hac orci lacus. Faucibus ipsum arcu lectus nibh sapien bibendum ullamcorper in. Diam tincidunt tincidunt erat at semper fermentum</p>
+            </div>
+
+            <div class="stats-grid">
+                <!-- Карточка 1: Cars -->
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <!-- Иконка Машины -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"></path><circle cx="6.5" cy="16.5" r="2.5"></circle><circle cx="16.5" cy="16.5" r="2.5"></circle></svg>
+                    </div>
+                    <div class="stat-content">
+                        <h3>540+</h3>
+                        <span>Cars</span>
+                    </div>
+                </div>
+
+                <!-- Карточка 2: Customers -->
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <!-- Иконка Клиента -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <div class="stat-content">
+                        <h3>20k+</h3>
+                        <span>Customers</span>
+                    </div>
+                </div>
+
+                <!-- Карточка 3: Years -->
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <!-- Иконка Календаря/Годов -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>
+                    </div>
+                    <div class="stat-content">
+                        <h3>25+</h3>
+                        <span>Years</span>
+                    </div>
+                </div>
+
+                <!-- Карточка 4: Miles -->
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <!-- Иконка Спидометра -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M12 8v4"></path><path d="M12 16h.01"></path></svg>
+                    </div>
+                    <div class="stat-content">
+                        <h3>20m+</h3>
+                        <span>Miles</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Приложения  -->
+    <section class="app-section">
+        <div class="container app-wrapper">
+            
+            <!-- Левая часть: Текст и кнопки -->
+            <div class="app-content">
+                <h2>Download<br>mobile app</h2>
+                <p>Imperdiet ut tristique viverra nunc. Ultrices orci vel auctor cursus turpis nibh placerat massa. Fermentum urna ut at et in. Turpis aliquet cras hendrerit enim condimentum. Condimentum interdum risus bibendum urna...</p>
+                
+                <div class="app-buttons">
+                    <!-- Заглушка для кнопки App Store -->
+                    <a href="#" class="app-btn">
+                        <img src="img/app-store-btn.png" alt="Download on App Store">
+                    </a>
+                    
+                    <!-- Заглушка для кнопки Google Play -->
+                    <a href="#" class="app-btn">
+                        <img src="img/google-play-btn.png" alt="Get it on Google Play">
+                    </a>
+                </div>
+            </div>
+
+            <!-- Правая часть: Картинка телефонов -->
+            <div class="app-image">
+                <!-- Заглушка для картинки с телефонами -->
+                <img src="img/phones-mockup.png" alt="Mobile App Preview">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Секция Поиска  -->
+    <section class="search-cta">
+        <div class="container">
+            <div class="search-content">
+                <h2>Enjoy every mile with<br>adorable companionship.</h2>
+                <p>Amet cras hac orci lacus. Faucibus ipsum arcu lectus nibh sapien bibendum ullamcorper in. Diam tincidunt tincidunt erat</p>
+                
+                <form class="search-form">
+                    <input type="text" placeholder="City" class="search-input">
+                    <button type="submit" class="search-btn">Search</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                
+                <!-- Левая колонка: Лого + Описание + Соцсети -->
+                <div class="footer-col footer-brand">
+                    <a href="#" class="footer-logo">
+                        <img src="img/footer-logo.png" alt="Car Rental Logo">
+                        Car Rental
+                    </a>
+                    <p>Faucibus faucibus pellentesque dictum turpis. Id pellentesque turpis massa a id iaculis lorem t...</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><img src="img/social-facebook.png" alt="Facebook"></a>
+                        <a href="#"><img src="img/social-instagram.png" alt="Instagram"></a>
+                        <a href="#"><img src="img/social-twitter.png" alt="Twitter"></a>
+                        <a href="#"><img src="img/social-youtube.png" alt="YouTube"></a>
+                    </div>
+                </div>
+
+                <!-- Средняя колонка 1:ссылки -->
+                <div class="footer-col">
+                    <h4>Useful links</h4>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">F.A.Q</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Vehicles</h4>
+                    <ul>
+                        <li><a href="#">Sedan</a></li>
+                        <li><a href="#">Cabriolet</a></li>
+                        <li><a href="#">Pickup</a></li>
+                        <li><a href="#">Minivan</a></li>
+                        <li><a href="#">SUV</a></li>
+                    </ul>
+                </div>
+
+                <!-- Правая колонка: Контакты + Download App -->
+                <div class="footer-col footer-contact">
+                    <div class="contact-item">
+                        <img src="img/icon-address.png" alt="Address">
+                        <div>
+                            <span>Address</span>
+                            <strong>Oxford Ave. Cary, NC 27511</strong>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <img src="img/icon-email.png" alt="Email">
+                        <div>
+                            <span>Email</span>
+                            <strong>nwiger@yahoo.com</strong>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <img src="img/icon-phone.png" alt="Phone">
+                        <div>
+                            <span>Phone</span>
+                            <strong>+537 547-6401</strong>
+                        </div>
+                    </div>
+
+                    <div class="download-app">
+                        <h4>Download App</h4>
+                        <a href="#"><img src="img/app-store-btn.png" alt="App Store"></a>
+                        <a href="#"><img src="img/google-play-btn.png" alt="Google Play"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Копирайт -->
+            <div class="footer-bottom">
+                <p>&copy; Copyright Car Rental 2024. Design by Figma.guru</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // ===== БУРГЕР-МЕНЮ =====
+    const burgerBtn = document.querySelector('.burger-btn');
+    const nav = document.querySelector('.nav');
+    
+    if (burgerBtn && nav) {
+        burgerBtn.addEventListener('click', function() {
+            nav.classList.toggle('active');
+            
+            if (nav.classList.contains('active')) {
+                burgerBtn.textContent = '✕';
+                burgerBtn.style.color = '#5e3ce6';
+            } else {
+                burgerBtn.textContent = '☰';
+                burgerBtn.style.color = '#1a1a2e';
+            }
+        });
+    }
+    
+    // Закрываем меню при клике на ссылку
+    document.querySelectorAll('.nav ul a').forEach(function(link) {
+        link.addEventListener('click', function() {
+            nav.classList.remove('active');
+            burgerBtn.textContent = '☰';
+            burgerBtn.style.color = '#1a1a2e';
+        });
+    });
+</script>
+
+</body>
+</html>

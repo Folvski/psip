@@ -1,0 +1,284 @@
+/* Сброс для страницы товара */
+body {
+    background: #fff;
+    padding: 20px;
+}
+
+.product-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Код товара */
+.product-code {
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.in-stock {
+    color: #4caf50;
+    font-weight: 500;
+}
+
+/* Сетка товара */
+.product-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr 300px;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Изображение */
+.product-image {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Основная информация */
+.product-title {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 20px 0;
+    color: #333;
+}
+
+.product-title a {
+    color: #0277bd;
+    text-decoration: none;
+}
+
+.product-title a:hover {
+    text-decoration: underline;
+}
+
+/* Таблица характеристик */
+.product-specs {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.product-specs tr {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.product-specs td {
+    padding: 10px 0;
+    vertical-align: top;
+}
+
+.product-specs td:first-child {
+    color: #666;
+    width: 40%;
+    padding-right: 20px;
+}
+
+.product-specs td:last-child {
+    color: #333;
+}
+
+/* Боковая панель */
+.product-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+/* Цена */
+.product-price {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.currency {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Рейтинг */
+.product-rating {
+    margin-bottom: 15px;
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+/* Кнопка "В корзину" */
+.btn-cart {
+    width: 100%;
+    padding: 15px;
+    background: #e91e63;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: background 0.3s;
+}
+
+.btn-cart:hover {
+    background: #c2185b;
+}
+
+/* Добавить в сравнение */
+.compare-link {
+    display: block;
+    text-align: center;
+    color: #0277bd;
+    text-decoration: underline;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.compare-link:hover {
+    color: #01579b;
+}
+
+/* Информация об оплате */
+.payment-info {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 4px;
+}
+
+.payment-monthly {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.payment-monthly .icon {
+    font-size: 20px;
+}
+
+.payment-monthly strong {
+    display: block;
+    color: #333;
+    font-size: 14px;
+}
+
+.payment-note {
+    font-size: 12px;
+    color: #999;
+    margin-top: 2px;
+}
+
+/* Информация о доставке */
+.delivery-info {
+    margin-top: 20px;
+}
+
+.delivery-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+.delivery-option .icon {
+    font-size: 18px;
+}
+
+.delivery-option strong {
+    display: block;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Навигация */
+.nav-links a {
+    color: #0277bd;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .product-image {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .product-sidebar {
+        position: static;
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-specs td {
+        display: block;
+        width: 100% !important;
+        padding: 5px 0;
+    }
+
+    .product-specs td:first-child {
+        padding-right: 0;
+        margin-top: 10px;
+        font-weight: 500;
+        color: #333;
+    }
+
+    .product-price {
+        font-size: 24px;
+    }
+
+    .btn-cart {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .product-code {
+        flex-direction: column;
+        gap: 5px;
+        font-size: 12px;
+    }
+
+    .product-title {
+        font-size: 16px;
+    }
+
+    .product-specs {
+        font-size: 13px;
+    }
+
+    .product-price {
+        font-size: 22px;
+    }
+}   

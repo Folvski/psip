@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDZ5 - Итоговая страница</title>
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">SHOP LOGO</div>
+        <div class="burger" onclick="document.querySelector('nav ul').classList.toggle('active')">☰</div>
+        <nav>
+            <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="wrapper">
+        
+        <!-- КОЛОНКА 1 (20%) -->
+        <aside class="col-left">
+            <div class="side-block">
+                <img src="https://via.placeholder.com/300x150?text=Акция+1" alt="Img 1">
+                <p>Сезонная распродажа: скидки до 40% на всю мебель!</p>
+            </div>
+            <div class="side-block">
+                <img src="https://via.placeholder.com/300x150?text=Доставка" alt="Img 2">
+                <p>Бесплатная доставка при заказе от 5000 руб.</p>
+            </div>
+            <div class="side-block">
+                <img src="https://via.placeholder.com/300x150?text=Гарантия" alt="Img 3">
+                <p>Гарантия 2 года на все товары из каталога.</p>
+            </div>
+        </aside>
+
+        <!-- КОЛОНКА 2 (60%) -->
+        <main class="col-center">
+            
+            <!-- Форма заказа (встроена из index.html) -->
+            <div class="center-block">
+                <div class="modal-header" style="background:#e91e63; color:#fff; padding:15px; border-radius:4px 4px 0 0; margin:-20px -20px 20px;">
+                    <h2 style="font-size:1.2rem; font-weight:500; margin:0;">Экспресс заказ</h2>
+                </div>
+                <form class="order-form" style="padding:0;">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-input" placeholder="Ваш номер телефона" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Размер</label>
+                        <select class="form-select">
+                            <option>S</option><option>M</option><option>L</option><option selected>XL</option><option>XXL</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Доставка</label>
+                        <select class="form-select">
+                            <option selected>Самовывоз</option><option>Курьером</option><option>Почта</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Адрес доставки и дополнительная информация</label>
+                        <textarea class="form-textarea" rows="4"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="submit-btn">Заказать</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Карточка товара (встроена из product.html) -->
+            <div class="center-block">
+                <div class="product-code" style="margin-bottom:10px;">
+                    <span style="color:#999; font-size:0.9rem;">код 5 884 036</span>
+                    <span class="in-stock" style="color:#4caf50; font-weight:500; font-size:0.9rem;">✓ В наличии</span>
+                </div>
+                <div class="product-grid" style="display:flex; flex-wrap:wrap; gap:20px;">
+                    <div class="product-image" style="flex:1 1 300px; background:#f5f5f5; padding:10px; border-radius:4px;">
+                        <img src="https://i.pinimg.com/736x/4c/32/4f/4c324feba2d5d65412e9192812545568.jpg" alt="Диван">
+                    </div>
+                    <div class="product-info" style="flex:1 1 300px;">
+                        <h3 class="product-title" style="font-size:1.1rem; margin:0 0 15px;">
+                            <a href="#" style="color:#0277bd; text-decoration:none;">Диван Mebelico Надежда 72 / 103085 (рогожка, серый)</a>
+                        </h3>
+                        <table class="product-specs" style="width:100%; border-collapse:collapse; font-size:0.9rem;">
+                            <tr><td style="padding:5px 0; color:#666; width:40%;">Длина</td><td style="padding:5px 0; color:#333;">201 см</td></tr>
+                            <tr><td style="padding:5px 0; color:#666;">Глубина</td><td style="padding:5px 0; color:#333;">80 см</td></tr>
+                            <tr><td style="padding:5px 0; color:#666;">Высота</td><td style="padding:5px 0; color:#333;">88 см</td></tr>
+                            <tr><td style="padding:5px 0; color:#666;">Обивка</td><td style="padding:5px 0; color:#333;">ткань</td></tr>
+                            <tr><td style="padding:5px 0; color:#666;">Механизм</td><td style="padding:5px 0; color:#333;">книжка</td></tr>
+                        </table>
+                    </div>
+                    <div class="product-sidebar" style="flex:1 1 200px;">
+                        <div class="product-price" style="font-size:1.5rem; font-weight:600; color:#333; margin-bottom:5px;">671,00 <span style="font-size:0.9rem;">р.</span></div>
+                        <div class="stars" style="color:#ffc107; margin-bottom:10px;">★★★★★</div>
+                        <button class="btn-cart" style="width:100%; padding:10px; background:#e91e63; color:#fff; border:none; border-radius:4px; cursor:pointer;">В корзину</button>
+                        <a href="#" style="display:block; text-align:center; color:#0277bd; margin:10px 0; font-size:0.9rem;">Добавить в сравнение</a>
+                        <div style="background:#f5f5f5; padding:10px; border-radius:4px; font-size:0.85rem; margin-bottom:10px;">
+                            💳 От 21,34 р./месяц<br><span style="color:#999;">при оплате частями</span>
+                        </div>
+                        <div style="font-size:0.85rem;">
+                            🚚 <strong>Курьером — завтра</strong><br>
+                            📦 <strong>Самовывоз — 15 марта</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- КОЛОНКА 3 (20%) -->
+        <aside class="col-right">
+            <div class="side-block">
+                <img src="https://via.placeholder.com/300x150?text=Отзывы" alt="Reviews">
+                <p>Наши клиенты довольны: более 1000 положительных отзывов.</p>
+            </div>
+            <div class="side-block">
+                <img src="https://via.placeholder.com/300x150?text=Блог" alt="Blog">
+                <p>Как выбрать идеальный диван: советы экспертов.</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Вариант 12 Нестеренко Иван</p>
+        <a href="https://t.me/your_telegram" target="_blank">Telegram</a>
+    </footer>
+
+</body>
+</html>

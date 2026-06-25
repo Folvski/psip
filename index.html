@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Все лабораторные работы</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: #f4f7fc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            padding: 40px 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 32px;
+            color: #1e293b;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        h1 span {
+            background: #3b82f6;
+            color: white;
+            font-size: 18px;
+            padding: 4px 14px;
+            border-radius: 40px;
+        }
+        .subtitle {
+            color: #64748b;
+            margin-bottom: 35px;
+            border-left: 4px solid #3b82f6;
+            padding-left: 16px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 18px;
+        }
+        .card {
+            background: #f8fafc;
+            border-radius: 18px;
+            padding: 20px 18px;
+            text-align: center;
+            transition: 0.25s ease;
+            border: 1px solid #e2e8f0;
+            text-decoration: none;
+            color: #0f172a;
+            font-weight: 600;
+            font-size: 18px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+        .card:hover {
+            background: #3b82f6;
+            color: white;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(59,130,246,0.3);
+            border-color: #3b82f6;
+        }
+        .card small {
+            display: block;
+            font-weight: 400;
+            font-size: 13px;
+            margin-top: 6px;
+            opacity: 0.7;
+        }
+        .card:hover small {
+            opacity: 0.9;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 14px;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 25px;
+        }
+        @media (max-width: 500px) {
+            .container { padding: 25px 20px; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>
+            📚 Лабораторные работы
+            <span>все</span>
+        </h1>
+        <div class="subtitle">
+            Нажми на нужную работу — она откроется в этом же окне
+        </div>
+
+        <div class="grid">
+            <a href="lab1-4/index.html" class="card">
+                🧪 Лабораторная 1–4
+                <small>Основы PHP</small>
+            </a>
+            <a href="lab5/псиип/z3/z1.html" class="card">
+                🔍 Лабораторная 5
+                <small>Массивы и строки</small>
+            </a>
+            <a href="lab6/idz5/index.html" class="card">
+                📊 Лабораторная 6
+                <small>Функции</small>
+            </a>
+            <a href="lab7/idz5/product.html" class="card">
+                🗂️ Лабораторная 7
+                <small>Работа с файлами</small>
+            </a>
+            <a href="lab8/idz5/main.html" class="card">
+                🗄️ Лабораторная 8
+                <small>Базы данных</small>
+            </a>
+            <a href="lab9/lab9.html" class="card">
+                🌐 Лабораторная 9
+                <small>Сессии и куки</small>
+            </a>
+            <a href="lab10-12/index.html" class="card">
+                🚀 Лабораторная 10–12
+                <small>ООП и MVC</small>
+            </a>
+            <a href="practice1/car/index.html" class="card" style="background: #eef2ff; border-color: #818cf8;">
+                🛠️ Практическая 1
+                <small>Итоговый проект</small>
+            </a>
+        </div>
+
+        <div class="footer">
+            Все работы открываются через Open Server · локальный сервер
+        </div>
+    </div>
+</body>
+</html>
